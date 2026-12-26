@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-305 -260 610 520">
+<defs><radialGradient id="glow" r="60%"><stop stop-color="#0ce2e7"/><stop offset=".58" stop-color="#00addd"/><stop offset="1" stop-color="#0076c6"/></radialGradient></defs>
+<path fill="url(#glow)" d="M-135-255h74L0-149l60-106h74L0-20z M-155-239l130 227h-72l-94-164z M154-239l37 64-45 77H74z M-264-76h105l37 64h-179z M64-76h200l37 64H27z M-301 12h278l-37 64h-204z M22 12h73l96 165-37 63z M119 12h182l-37 64H156z M-149 99h75l-80 141-37-63z M0 24l37 64-97 167h-74z M51 112l83 143H60L13 176z"/>
+</svg>
